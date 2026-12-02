@@ -2,8 +2,8 @@
 
 List of tools and techniques for working with relational databases inspired by other awesome lists.
 
-* [PostgreSQL](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,198 | 🐛 160 | 📅 2026-11-05 - There is alread a whole awesome list just for PostgreSQL.
-* [MySQL](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,620 | 🐛 37 | 🌐 Python | 📅 2026-11-24 - There is already a whole awesome list just for MySQL.
+* [PostgreSQL](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,200 | 🐛 162 | 📅 2026-12-01 - There is alread a whole awesome list just for PostgreSQL.
+* [MySQL](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,620 | 🐛 35 | 🌐 Python | 📅 2026-12-01 - There is already a whole awesome list just for MySQL.
 * [Oracle](#oracle) - Software and packages specifically for Oracle and PL/SQL.
 * [SQL Server](#sqlserver) - Software and packages specifically for SQL Server and T-SQL.
 * Cross Platform Stuff
@@ -29,19 +29,19 @@ List of tools and techniques for working with relational databases inspired by o
 
 ## <a name="formatter"></a>Formatters
 
-* [Poor SQL](http://poorsql.com/) - Instant Free and Open-Source T-SQL Formatting (look here for the plugins and whatnot: <https://github.com/TaoK/PoorMansTSqlFormatter> ⭐ 1,022 | 🐛 154 | 🌐 JavaScript | 📅 2023-07-14 )
+* [Poor SQL](http://poorsql.com/) - Instant Free and Open-Source T-SQL Formatting (look here for the plugins and whatnot: <https://github.com/TaoK/PoorMansTSqlFormatter> ⭐ 1,021 | 🐛 154 | 🌐 JavaScript | 📅 2023-07-14 )
 * [SQL Format](http://www.dpriver.com/pp/sqlformat.htm) - Instant SQL Formatter
 * [ExtendsClass](https://extendsclass.com/sql-formatter.html) - Online SQL formatter
 * [CodeNeat SQL Formatter](https://codeneat.dev/sql-formatter) - Privacy-first online SQL formatter supporting 7 dialects.
 
 ## <a name="tools"></a>Tools
 
-* [PgCLI](https://github.com/dbcli/pgcli) ⭐ 13,464 | 🐛 60 | 🌐 Python | 📅 2026-11-28 - Postgres CLI with autocompletion and syntax highlighting
-* [WhoDB](https://github.com/clidey/whodb) ⭐ 5,074 | 🐛 27 | 🌐 Go | 📅 2026-11-30 - SQL/NoSQL/Graph/Cache/Object data explorer with AI-powered chat + other useful features
-* [SchemaSpy](https://github.com/schemaspy/schemaspy) ⭐ 3,743 | 🐛 304 | 🌐 HTML | 📅 2026-03-05 - we will do the best to simplify documentation process of your database
-* [SQLPage](https://github.com/lovasoa/SQLpage) ⭐ 2,588 | 🐛 144 | 🌐 Rust | 📅 2026-11-30 - Open-source SQL-only website builder
-* [ERAlchemy](https://github.com/Alexis-benoist/eralchemy) ⭐ 1,434 | 🐛 15 | 🌐 Python | 📅 2026-05-05 - ERAlchemy generates Entity Relation (ER) diagram from databases
-* [sqruff](https://github.com/quarylabs/sqruff) ⭐ 1,428 | 🐛 60 | 🌐 Rust | 📅 2026-11-30 - A SQL linter and formatter written in Rust that supports various SQL dialects and integrates with VSCode through a plugin.
+* [PgCLI](https://github.com/dbcli/pgcli) ⭐ 13,466 | 🐛 60 | 🌐 Python | 📅 2026-11-28 - Postgres CLI with autocompletion and syntax highlighting
+* [WhoDB](https://github.com/clidey/whodb) ⭐ 5,077 | 🐛 27 | 🌐 Go | 📅 2026-12-02 - SQL/NoSQL/Graph/Cache/Object data explorer with AI-powered chat + other useful features
+* [SchemaSpy](https://github.com/schemaspy/schemaspy) ⭐ 3,745 | 🐛 304 | 🌐 HTML | 📅 2026-03-05 - we will do the best to simplify documentation process of your database
+* [SQLPage](https://github.com/lovasoa/SQLpage) ⭐ 2,589 | 🐛 142 | 🌐 Rust | 📅 2026-12-02 - Open-source SQL-only website builder
+* [ERAlchemy](https://github.com/Alexis-benoist/eralchemy) ⭐ 1,435 | 🐛 15 | 🌐 Python | 📅 2026-05-05 - ERAlchemy generates Entity Relation (ER) diagram from databases
+* [sqruff](https://github.com/quarylabs/sqruff) ⭐ 1,430 | 🐛 61 | 🌐 Rust | 📅 2026-12-02 - A SQL linter and formatter written in Rust that supports various SQL dialects and integrates with VSCode through a plugin.
 * [PixQL](https://github.com/Phildo/pixQL) ⭐ 383 | 🐛 3 | 🌐 C | 📅 2018-08-06 - Command-line image processing tool in SQL by @Phildo
 * [BigBash](https://github.com/zalando/bigbash) ⭐ 294 | 🐛 3 | 🌐 Java | 📅 2016-07-16 - Open-source converter that generates a bash one-liner from an SQL Select query, no database necessary
 * [SlowQL](https://github.com/makroumi/slowql) ⭐ 233 | 🐛 0 | 🌐 Rust | 📅 2026-06-30 - SQL static analyzer with extensive rules for security, performance, and quality. Zero dependencies, completely offline.
@@ -60,7 +60,7 @@ List of tools and techniques for working with relational databases inspired by o
 
 ## <a name="resources"></a>Resources
 
-* [SQL tips and tricks](https://github.com/ben-nour/SQL-tips-and-tricks) ⭐ 2,311 | 🐛 2 | 🌐 SQL | 📅 2025-11-23 - SQL tips that cover everything from readability to common pitfalls.
+* [SQL tips and tricks](https://github.com/ben-nour/SQL-tips-and-tricks) ⭐ 2,312 | 🐛 2 | 🌐 SQL | 📅 2025-11-23 - SQL tips that cover everything from readability to common pitfalls.
 * [SQL Syntax Cheat Sheet](https://github.com/mergisi/sql-syntax-cheat-sheet) ⭐ 56 | 🐛 0 | 📅 2026-03-09 - Comprehensive SQL reference including: DDL, DML, JOINs, window functions, CTEs, performance tips, and common mistakes.
 * [Curated SQL Learning Resources on Hackr.io](https://hackr.io/tutorials/learn-sql) - Programming Community Curated Resources for learning SQL
 * [Basic and advanced concepts of SQL with examples on Scaler](https://www.scaler.com/topics/sql/) - A curated interactive space for aspiring programmers to learn and master their SQL skills.
@@ -68,4 +68,4 @@ List of tools and techniques for working with relational databases inspired by o
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
